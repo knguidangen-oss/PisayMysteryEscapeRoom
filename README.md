@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-=======
 Hello po
 
 December 3 - Me and Isabelo had a really hard time trying to understand how to use VS code as
@@ -17,4 +14,4 @@ December 6 - Isabelo, I finally finished game_system.py and did print menu for m
 December 7 - Isabelo, Done with the main.py. I added all the functions that will result to when a user inputs a number 1 - 4. I also added a commend the shows an error when a person inputs any number other than 1-4.
 
 December 7 - Klyde, I messed up badly, I didn't know all the .py files should be in the main branch. I asked google for help on how to fix this and almost all the codes got deleted so I had to restart them. Luckily I have it all saved in a separated file. I think it was a hard reset that I have to fix even this readme file. I fixed it anyways by deleting the files in main.py while me and isabelo pushed our codes on separate branches
->>>>>>> origin/main
+main
