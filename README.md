@@ -18,3 +18,25 @@ December 7 - Klyde, I messed up badly, I didn't know all the .py files should be
 December 7 - Me and Klyde decided to finish this CS but we didn't know what to do after and we used a bit of help from Google for us to understand how to use terminal instead.
 
 December 7 - I finished my test file while Isabelo did his for our main.py to not be corrupted if ever something happes and we also added a recovery file using terminal to recover the demo file we deleted.
+
+ACTIVITY DESCRIPTION AND INSTRUCTION
+
+This project, Pisay Mystery Escape Room puzzle in Python. In the game, players are locked inside a computer laboratory and must solve three challenges in order to escape which are Cipher Terminal, Logic Console, and Final Security Lock. Each puzzle allows only three incorrect attempts before permanently locking out.
+
+This project applies five Object-Oriented Programming concepts in Python:
+- Abstraction: EscapePuzzle as an abstract base class
+- Encapsulation: keeping answers, completion status, and attempts private
+- Inheritance: connecting CipherPuzzle, LogicPuzzle, and CodeVault to EscapePuzzle
+- Method Overridin: customizing display_puzzle and check_answer for each puzzle
+- Polymorphism: using one run_puzzle function to handle all three puzzle types
+
+How to Run the Program
+1. Download or clone this repository and open the folder in Visual Studio Code.
+2. Make sure Python 3 is installed on your computer.
+3. Open the terminal inside the project folder and run:
+   python main.py
+4. Follow the on-screen menu (options 1 to 4) to check your progress, answer the current puzzle, view incorrect attempts, or exit the game.
+
+Individual Contributions
+- Klyde : Coded escape_puzzle.py, cipher_puzzle.py, and logic_puzzle.py, and worked on the feature-puzzle-classes branch, pull request reviews, and testing.
+- Isabelo : Coded code_vault.py, game_system.py, and main.py, and worked on the feature-escape-system branch, integration testing, and documentation.
