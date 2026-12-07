@@ -1,6 +1,6 @@
 ﻿from abc import ABC, abstractmethod
 class EscapePuzzle(ABC):
-    MAX_ATTEMPTS = 3
+    max_attempts = 3
     def __init__(self, puzzle_name, answer):
         self.puzzle_name = puzzle_name
         self.__answer = str(answer)
@@ -15,10 +15,10 @@ class EscapePuzzle(ABC):
     def mark_solved(self):
         self.__solved = True
     def record_attempt(self):
-        if self.__attempts < self.MAX_ATTEMPTS:
+        if self.__attempts < self.max_attempts:
             self.__attempts += 1
     def is_locked_out(self):
-        return not self.__solved and self.__attempts >= self.MAX_ATTEMPTS
+        return not self.__solved and self.__attempts >= self.max_attempts
     @abstractmethod
     def display_puzzle(self):
         pass
