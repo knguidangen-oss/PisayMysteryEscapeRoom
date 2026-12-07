@@ -23,3 +23,4 @@ class CipherPuzzle(EscapePuzzle):
             self.record_attempt()
             return False
 
+

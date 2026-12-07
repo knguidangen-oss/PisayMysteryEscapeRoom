@@ -28,3 +28,4 @@ class LogicPuzzle(EscapePuzzle):
 
         self.record_attempt()
         return False
+
