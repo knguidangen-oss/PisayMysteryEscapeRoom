@@ -28,4 +28,3 @@ class CodeVault(EscapePuzzle):
 
         self.record_attempt()
         return False
-sada
