@@ -16,3 +16,5 @@ December 7 - Isabelo, Done with the main.py. I added all the functions that will
 December 7 - Klyde, I messed up badly, I didn't know all the .py files should be in the main branch. I asked google for help on how to fix this and almost all the codes got deleted so I had to restart them. Luckily I have it all saved in a separated file. I think it was a hard reset that I have to fix even this readme file. I fixed it anyways by deleting the files in main.py while me and isabelo pushed our codes on separate branches
 
 December 7 - Me and Klyde decided to finish this CS but we didn't know what to do after and we used a bit of help from Google for us to understand how to use terminal instead.
+
+December 7 - I finished my test file while Isabelo did his for our main.py to not be corrupted if ever something happes and we also added a recovery file using terminal to recover the demo file we deleted.
